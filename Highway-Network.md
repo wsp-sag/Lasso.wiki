@@ -1,10 +1,28 @@
 
-| **Variable Name** | **Source** | DBF Name (if applicable) | former name |
+| **Variable Name** | **Source** | Export Name (if applicable) | former name |
 |-------------------|------------|----------|-----|
+| model_link_id | network standard <-- travel model | link_id | LINK_ID |
+| osm_id | network standard <-- osm | na | na |
+| shstRefId | network standard <-- Shared Streets | na | na |
+| u | network standard <-- osm node id | na | na |
+| v | network standard <-- osm node id | na | na |
+| A | network standard <-- model node id | A | A |
+| B | network standard <-- model node id | B | B |
+| geometryId | reference for geometry in shape.txt <-- shared streets | geoId | NA |
+| locationReferences | list of u an v shared streets references <-- shared streets | na | na |
 | distance | calculated in lasso or from geometry if missing from network standard | distance | DISTANCE |
-| roadway | network standard / osm | roadway | ASGNGRP | 
-| name | network standard / osm | name | NC_NAME |
+| roadway | network standard <-- osm | roadway | ASGNGRP | 
+| name | network standard <-- osm | name | NC_NAME |
+| bridge | network standard <-- osm | na | na |
+| tunnel | network standard <-- osm | na | na |
+| width | network standard <-- osm | na | na |
+| max_speed | network standard <-- osm | na | na |
 | roadway_class | calculated in lasso on input | rdclass | RCNUM |
+| bike_access | network standard | bike | bike or isBikeLink |
+| transit_access | network standard | transit | isTransitLink |
+| walk_access | network standard | walk | isWalkLink |
+| drive_access | network standard | drive | isDriveLink |
+| truck_access | network standard | truck | NA |
 | lanes* | network standard <-- osm + MRCC, expanded by time period in lasso write out| NA | LANES |
 | access* | network standard, expanded by time period in lasso write out | NA | HOV |
 | price* | network standard, expanded by time period and access class in lasso write out | NA | HOV |
