@@ -11,7 +11,7 @@
 | geometryId | reference for geometry in shape.txt <-- shared streets | geoId | NA |
 | locationReferences | list of u an v shared streets references <-- shared streets | na | na |
 | distance | calculated in lasso or from geometry if missing from network standard | distance | DISTANCE |
-| roadway | network standard <-- osm | roadway | ASGNGRP | 
+| roadway | network standard <-- osm | roadway | na | 
 | name | network standard <-- osm | name | NC_NAME |
 | bridge | network standard <-- osm | na | na |
 | tunnel | network standard <-- osm | na | na |
@@ -57,6 +57,7 @@
 | price_hov3_NT | calculated in lasso on write out | P_HOV3_NT | ?
 | price_truck_NT | calculated in lasso on write out | P_TRK_NT | ?
 | roadway_class_index | calculated in lasso on write out | rdclass_ix | RCI
+| assignment_group | calculated in lasso on write out | assgngrp | ASGNGRP
 | access_AM | calculated in lasso on write out | ACCESS_AM |  |
 | access_MD | calculated in lasso on write out| ACCESS_MD | |
 | access_PM | calculated in lasso on write out| ACCESS_PM | |
