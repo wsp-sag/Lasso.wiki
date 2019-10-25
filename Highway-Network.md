@@ -1,3 +1,15 @@
+## Nodes
+
+| **Variable Name** | **Source** | Export Name (if applicable) | former name |
+|-------------------|------------|----------|-----|
+| model_node_id | network standard <-- travel model | node_id | N |
+| osm_node_id | network standard <-- OSM | osmnodeid | na |
+| ShStRefId | network standard <---ShSt | shstrefid | ShStRefId |
+| outboundReferenceId | network standard <---ShSt | na | na |
+| inboundReferenceId | network standard <---ShSt | na | na |
+| geometry | network standard <---ShSt | split into X, Y | X, Y |
+
+## Links
 
 | **Variable Name** | **Source** | Export Name (if applicable) | former name |
 |-------------------|------------|----------|-----|
