@@ -4,9 +4,13 @@
 |-------------------|------------|----------|-----|
 | model_node_id | network standard <-- travel model | node_id | N |
 | osm_node_id | network standard <-- OSM | osmnodeid | na |
-| ShStRefId | network standard <---ShSt | shstrefid | ShStRefId |
+| ShStReferenceId | network standard <---ShSt | shstrefid | ShStRefId |
 | outboundReferenceId | network standard <---ShSt | na | na |
 | inboundReferenceId | network standard <---ShSt | na | na |
+| bike_node | network standard <-- OSM | | |
+| transit_node network standard <-- OSM | tran_node | | |
+| walk_node | network standard <-- OSM | | |
+| drive_node | network standard <-- OSM | | |
 | geometry | network standard <---ShSt | split into X, Y | X, Y |
 
 ## Links
@@ -15,12 +19,12 @@
 |-------------------|------------|----------|-----|
 | model_link_id | network standard <-- travel model | link_id | LINK_ID |
 | osm_id | network standard <-- osm | na | na |
-| shstRefId | network standard <-- Shared Streets | na | na |
+| shstReferenceId | network standard <-- Shared Streets | na | na |
 | u | network standard <-- osm node id | na | na |
 | v | network standard <-- osm node id | na | na |
 | A | network standard <-- model node id | A | A |
 | B | network standard <-- model node id | B | B |
-| geometryId | reference for geometry in shape.txt <-- shared streets | geoId | NA |
+| shstGeometryId | reference for geometry in shape.txt <-- shared streets | geoId | NA |
 | locationReferences | list of u an v shared streets references <-- shared streets | na | na |
 | distance | calculated in lasso or from geometry if missing from network standard | distance | DISTANCE |
 | roadway | network standard <-- osm | roadway | na | 
