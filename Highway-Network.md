@@ -8,7 +8,7 @@
 | outboundReferenceId | network standard <---ShSt | na | na |
 | inboundReferenceId | network standard <---ShSt | na | na |
 | bike_node | network standard <-- OSM | | |
-| transit_node network standard <-- OSM | tran_node | | |
+| transit_node | network standard <-- OSM | tran_node | | |
 | walk_node | network standard <-- OSM | | |
 | drive_node | network standard <-- OSM | | |
 | geometry | network standard <---ShSt | split into X, Y | X, Y |
@@ -34,7 +34,8 @@
 | width | network standard <-- osm | na | na |
 | max_speed | network standard <-- osm | na | na |
 | roadway_class | calculated in lasso on input | rdclass | RCNUM |
-| bike_access | network standard | bike | bike or isBikeLink |
+| bike_facility | network standard bicycle facility | bike_fac | bike |
+| bike_access | network standard | bike | isBikeLink |
 | transit_access | network standard | transit | isTransitLink |
 | walk_access | network standard | walk | isWalkLink |
 | drive_access | network standard | drive | isDriveLink |
