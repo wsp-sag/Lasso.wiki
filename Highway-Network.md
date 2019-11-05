@@ -18,7 +18,7 @@
 | **Variable Name** | **Source** | Export Name (if applicable) | former name |
 |-------------------|------------|----------|-----|
 | model_link_id | network standard <-- travel model | link_id | LINK_ID |
-| osm_id | network standard <-- osm | na | na |
+| osm_link_id | network standard <-- osm | na | na |
 | shstReferenceId | network standard <-- Shared Streets | na | na |
 | u | network standard <-- osm node id | na | na |
 | v | network standard <-- osm node id | na | na |
