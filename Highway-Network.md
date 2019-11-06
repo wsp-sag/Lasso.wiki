@@ -29,6 +29,7 @@
 | distance | calculated in lasso or from geometry if missing from network standard | distance | DISTANCE |
 | roadway | network standard <-- osm | roadway | na | 
 | name | network standard <-- osm | name | NC_NAME |
+| ref | network standard <-- osm | ref | na |
 | bridge | network standard <-- osm | na | na |
 | tunnel | network standard <-- osm | na | na |
 | width | network standard <-- osm | na | na |
