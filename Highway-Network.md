@@ -44,16 +44,16 @@
 | lanes* | network standard <-- osm + MRCC, expanded by time period in lasso write out| NA | LANES |
 | access* | network standard, expanded by time period in lasso write out | NA | HOV |
 | price* | network standard, expanded by time period and access class in lasso write out | NA | HOV |
-| transit_priority* | network standard <-- osm | NA | T_PRIORITY | 
+| trn_priority* | network standard <-- osm | NA | T_PRIORITY | 
 | traveltime_assert* | network standard <--  osm | NA | T_MANTIME |
-| transit_priority_AM  | calculated in lasso on write out | tp_AM | |
-| transit_priority_MD  | calculated in lasso on write out | tp_MD | |
-| transit_priority_PM  | calculated in lasso on write out | tp_PM | |
-| transit_priority_NT  | calculated in lasso on write out | tp_NT | |
-| traveltime_assert_AM  | calculated in lasso on write out | tta_AM | |
-| traveltime_assert_MD  | calculated in lasso on write out | tta_MD | |
-| traveltime_assert_PM  | calculated in lasso on write out | tta_PM | |
-| traveltime_assert_NT  | calculated in lasso on write out | tta_NT | |
+| trn_priority_AM  | calculated in lasso on write out | tp_AM | |
+| trn_priority_MD  | calculated in lasso on write out | tp_MD | |
+| trn_priority_PM  | calculated in lasso on write out | tp_PM | |
+| trn_priority_NT  | calculated in lasso on write out | tp_NT | |
+| ttime_assert_AM  | calculated in lasso on write out | tta_AM | |
+| ttime_assert_MD  | calculated in lasso on write out | tta_MD | |
+| ttime_assert_PM  | calculated in lasso on write out | tta_PM | |
+| ttime_assert_NT  | calculated in lasso on write out | tta_NT | |
 | lanes_AM | calculated in lasso on write out | lanes_AM | |
 | lanes_MD | calculated in lasso on write out| lanes_MD | |
 | lanes_PM | calculated in lasso on write out| lanes_PM | |
@@ -74,8 +74,8 @@
 | price_hov2_NT | calculated in lasso on write out | P_HOV2_NT | ?
 | price_hov3_NT | calculated in lasso on write out | P_HOV3_NT | ?
 | price_truck_NT | calculated in lasso on write out | P_TRK_NT | ?
-| roadway_class_index | calculated in lasso on write out | rdclass_ix | RCI
-| assignment_group | calculated in lasso on write out | assgngrp | ASGNGRP
+| road_class_idx | calculated in lasso on write out | rdclass_ix | RCI
+| assign_group | calculated in lasso on write out | assgngrp | ASGNGRP
 | access_AM | calculated in lasso on write out | ACCESS_AM |  |
 | access_MD | calculated in lasso on write out| ACCESS_MD | |
 | access_PM | calculated in lasso on write out| ACCESS_PM | |
@@ -83,7 +83,7 @@
 | mpo | calculated in lasso on write out| mpo | MPO |
 | area_type | calculated in lasso on write out | area_type | AREA |
 | county | calculated in lasso on write out | county | COUNTY |
-| centroid_connector | calculated in lasso on write out | centroid | CENTROID |
+| centroidconnect | calculated in lasso on write out | centroid | CENTROID |
 | mrcc_id | calculated in lasso on input from spatial join to MnDOT data | mrcc_id | TGLID |
 | AADT | calculated in lasso from spatial join to MnDOT data
 | count_year | calculated in lasso from spatial join to MnDOT data | count_year | 
