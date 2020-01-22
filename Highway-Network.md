@@ -4,7 +4,7 @@
 |-------------------|------------|----------|-----|
 | model_node_id | network standard <-- travel model | node_id | N |
 | osm_node_id | network standard <-- OSM | osmnodeid | na |
-| ShStReferenceId | network standard <---ShSt | shstrefid | ShStRefId |
+| shstReferenceId | network standard <---ShSt | shstrefid | ShStRefId |
 | outboundReferenceId | network standard <---ShSt | na | na |
 | inboundReferenceId | network standard <---ShSt | na | na |
 | bike_node | network standard <-- OSM | | |
