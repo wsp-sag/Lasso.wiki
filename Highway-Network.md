@@ -36,8 +36,9 @@
 | max_speed | network standard <-- osm | na | na |
 | roadway_class | calculated in lasso on input | rdclass | RCNUM |
 | bike_facility | network standard bicycle facility | bike_fac | bike |
+| bus_only | network standard | bus_only | isTransitLink |
+| rail_only | network standard | rail_only | isTransitLink |
 | bike_access | network standard | bike | isBikeLink |
-| transit_access | network standard | transit | isTransitLink |
 | walk_access | network standard | walk | isWalkLink |
 | drive_access | network standard | drive | isDriveLink |
 | truck_access | network standard | truck | NA |
